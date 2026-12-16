@@ -28,7 +28,7 @@ export const PERSONAL_INFO = {
     degree: 'B.E. Computer Science Engineering',
     college: 'Mahendra College of Engineering',
     // Editable placeholder: replace with your actual study years (e.g., "2022 – 2026")
-    period: 'Add Study Duration (e.g., 2022 – 2026)',
+    period: '2025 – 2029',
     // Editable placeholder: replace with your location or academic focus if desired
     focus: 'Full Stack Web Development & Core Computer Science',
   },
@@ -48,7 +48,7 @@ export const SOCIAL_LINKS = {
   // Editable placeholder: enter your real email address below (e.g., "haripriya@example.com")
   // Leave empty ("") while unconfigured so the site clearly marks it as a placeholder.
   email: '',
-  emailPlaceholder: 'your.email@example.com',
+  emailPlaceholder: 'haripriya200725@gmail.com',
 }
 
 /**
@@ -141,8 +141,8 @@ export const PROJECTS = [
     technologies: ['React.js', 'JavaScript', 'Tailwind CSS', 'Vite'],
     image: '/assets/portfolio-preview.svg',
     // Editable placeholders: add your GitHub repository URL and deployed live URL when ready
-    githubUrl: '',
-    liveUrl: '',
+    githubUrl: 'https://github.com/haripriya-e12/portfolio',
+    liveUrl: 'https://portfolio-25122007.onrender.com',
     status: 'Featured Project',
   },
 ]
@@ -164,10 +164,10 @@ export const INTERNSHIPS = [
       'Placeholder: Add testing, debugging, or collaborative workflow experience.',
     ],
     // Optional: populate label and/or url later to display the Certificate section
-    certificate: {
-      label: '',
-      url: '',
-    },
+    // certificate: {
+    //   label: '',
+    //   url: '',
+    // },
   },
 ]
 
