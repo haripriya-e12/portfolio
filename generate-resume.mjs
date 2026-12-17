@@ -288,14 +288,14 @@ for (const task of RESUME_DATA.internship.tasks) {
   drawBullet(task, COLORS.placeholder)
 }
 
-doc
-  .font('Helvetica-Bold')
-  .fontSize(9.1)
-  .fillColor(COLORS.text)
-  .text('Certificate: ', MARGIN_LEFT, doc.y + 1, { continued: true })
-  .font('Helvetica')
-  .fillColor(COLORS.placeholder)
-  .text(RESUME_DATA.internship.certificate)
+// doc
+//   .font('Helvetica-Bold')
+//   .fontSize(9.1)
+//   .fillColor(COLORS.text)
+//   .text('Certificate: ', MARGIN_LEFT, doc.y + 1, { continued: true })
+//   .font('Helvetica')
+//   .fillColor(COLORS.placeholder)
+//   .text(RESUME_DATA.internship.certificate)
 
 // 6. Projects
 drawSectionHeading('Projects')
