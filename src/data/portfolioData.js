@@ -68,7 +68,6 @@ export const SKILLS = [
     id: 'css',
     name: 'CSS',
     category: 'Frontend',
-    
     summary: 'Flexbox, CSS Grid, responsive layouts, and modern visual styling.',
   },
   {
@@ -152,11 +151,11 @@ export const INTERNSHIPS = [
     domain: 'MERN Stack',
     technologies: ['MongoDB', 'Express.js', 'React.js', 'Node.js'],
     tasks: [
-      'Designed a responsive portfolio website.'
-      'Created multiple sections including Home, About, Skills, Projects, Internship and Contact.'
-      'Integrated LinkedIn and GitHub profile links.'
-      'Added Resume PDF download functionality.'
-      'Designed a modern and user-friendly interface.'
+         'Designed a responsive portfolio website.'
+         'Created multiple sections including Home, About, Skills, Projects, Internship and Contact.'
+         'Integrated LinkedIn and GitHub profile links.'
+         'Added Resume PDF download functionality.'
+         'Designed a modern and user-friendly interface.'
     ],
     // Optional: populate label and/or url later to display the Certificate section
     // certificate: {
