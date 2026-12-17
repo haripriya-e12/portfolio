@@ -47,8 +47,8 @@ export const SOCIAL_LINKS = {
   github: 'https://github.com/haripriya-e12',
   // Editable placeholder: enter your real email address below (e.g., "haripriya@example.com")
   // Leave empty ("") while unconfigured so the site clearly marks it as a placeholder.
-  email: '',
-  emailPlaceholder: 'your.email@example.com',
+  email: 'haripriya200725@gmail.com',
+  emailPlaceholder: '',
 }
 
 /**
