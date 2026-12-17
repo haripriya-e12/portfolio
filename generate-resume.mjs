@@ -207,14 +207,14 @@ doc
   })
 
 // 2. About Me
-drawSectionHeading('About Me')
-doc
-  .font('Helvetica')
-  .fontSize(9.5)
-  .fillColor(COLORS.text)
-  .text(RESUME_DATA.aboutMe, MARGIN_LEFT, doc.y, {
-    width: CONTENT_WIDTH,
-    lineGap: 1.8,
+// drawSectionHeading('About Me')
+// doc
+//   .font('Helvetica')
+//   .fontSize(9.5)
+//   .fillColor(COLORS.text)
+//   .text(RESUME_DATA.aboutMe, MARGIN_LEFT, doc.y, {
+//     width: CONTENT_WIDTH,
+//     lineGap: 1.8,
   })
 
 // 3. Education
