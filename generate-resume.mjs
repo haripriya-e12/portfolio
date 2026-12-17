@@ -152,7 +152,7 @@ doc
   .fontSize(8.8)
   .fillColor(COLORS.muted)
   .text(
-    `Email: ${RESUME_DATA.contact.email}   |   Phone: ${RESUME_DATA.contact.phone}   |   Location: ${RESUME_DATA.contact.location}  (Editable Placeholders)`,
+    `Email: ${RESUME_DATA.contact.email}   |   Phone: ${RESUME_DATA.contact.phone}   |   Location: ${RESUME_DATA.contact.location} `,
     MARGIN_LEFT,
     doc.y,
     { width: CONTENT_WIDTH },
