@@ -188,7 +188,7 @@ export function Contact({ onDownloadResume }) {
                 </div>
               </div>
 
-              <div className="glass-card rounded-2xl p-5 text-xs leading-relaxed text-[#5C4E8E]">
+              {/* <div className="glass-card rounded-2xl p-5 text-xs leading-relaxed text-[#5C4E8E]">
                 <div className="flex items-start gap-2.5">
                   <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#7052C8]" aria-hidden="true" />
                   <p>
@@ -204,7 +204,7 @@ export function Contact({ onDownloadResume }) {
                     .
                   </p>
                 </div>
-              </div>
+              </div> */}
             </div>
 
             {/* Right Column: Validated Contact Form */}
